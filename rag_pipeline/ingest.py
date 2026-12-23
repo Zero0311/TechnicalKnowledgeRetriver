@@ -59,26 +59,37 @@ def load_document(path: str) -> str:
     raise ValueError(f"Unsupported file type: {ext} ({path})")
 
 def clean_text(text: str) -> str:
+    # Strip YAML front matter and Hugo-style shortcodes (common in docs repos)
+    text = re.sub(r"\A---\n.*?\n---\n", "", text.replace("\r", "\n"), flags=re.S)
+    text = re.sub(r"\{\{[<%].*?[>%]\}\}", "", text, flags=re.S)
     # Normalize whitespace
-    text = text.replace("\r", "\n")
     text = re.sub(r"\n{3,}", "\n\n", text)
     text = re.sub(r"[ \t]{2,}", " ", text)
     return text.strip()
 
+def _snap(text: str, start: int, end: int, min_frac: float = 0.6) -> int:
+    """Move `end` back to a paragraph / line / sentence boundary inside the window."""
+    if end >= len(text):
+        return end
+    lo = start + int((end - start) * min_frac)
+    for sep in ("\n\n", "\n", ". "):
+        j = text.rfind(sep, lo, end)
+        if j != -1:
+            return j + len(sep)
+    return end
+
 def chunk_text(text: str, chunk_size: int, overlap: int, min_chars: int) -> List[str]:
     if not text:
         return []
-    chunks = []
-    start = 0
-    n = len(text)
+    chunks, start, n = [], 0, len(text)
     while start < n:
-        end = min(n, start + chunk_size)
-        chunk = text[start:end]
+        end = _snap(text, start, min(n, start + chunk_size))
+        chunk = text[start:end].strip()
         if len(chunk) >= min_chars:
             chunks.append(chunk)
-        if end == n:
+        if end >= n:
             break
-        start = max(0, end - overlap)
+        start = max(start + 1, end - overlap)
     return chunks
 
 def iter_files(input_dir: str) -> List[str]:
