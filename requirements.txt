@@ -12,3 +12,4 @@ uvicorn>=0.27
 pydantic>=2.6
 beautifulsoup4>=4.12
 pypdf>=4.1
+rank-bm25>=0.2.2
