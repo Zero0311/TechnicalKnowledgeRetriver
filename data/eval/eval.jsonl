@@ -1,0 +1,85 @@
+{"question": "How can I create a config map from a file?", "gold_ids": ["35680c75649d060f7b16882f7ac8b1a9f7519874_00007"], "raw_no": 1, "edited": false, "screened_by": "claude"}
+{"question": "When does the kubelet set the PodReadyToStartContainers condition?", "gold_ids": ["85723648c0726dd7cbe572088f290561e5fc34af_00009"], "raw_no": 5, "edited": false, "screened_by": "claude"}
+{"question": "How do I use custom volume populators in Kubernetes?", "gold_ids": ["d0c5a7f950756150712a363b3e6d7947d6a92f1b_00001"], "raw_no": 6, "edited": false, "screened_by": "claude"}
+{"question": "What are the taints of kube-worker-1?", "gold_ids": ["67ee38188f3cc8b16ba131d15ac3e34810f10b50_00003"], "raw_no": 8, "edited": false, "screened_by": "claude"}
+{"question": "What is the convention on Windows to use instead of /?", "gold_ids": ["e1f2b13b60084f3782aeb25cb7437c3e3f6a8860_00012"], "raw_no": 9, "edited": false, "screened_by": "claude"}
+{"question": "How do I create a Pod with environment variable SPECIAL_LEVEL_KEY=very?", "gold_ids": ["35680c75649d060f7b16882f7ac8b1a9f7519874_00021"], "raw_no": 13, "edited": false, "screened_by": "claude"}
+{"question": "How can I restart the worker process in nginx?", "gold_ids": ["a2ca8f2ddd774ac013ae78edb55a4af3ffaae9df_00001"], "raw_no": 16, "edited": false, "screened_by": "claude"}
+{"question": "How do I restart the kubelet service?", "gold_ids": ["a54c5cd5046c04550ded76eed696100bb17924ab_00008"], "raw_no": 19, "edited": false, "screened_by": "claude"}
+{"question": "What is the shared pool for containers in burstable pods?", "gold_ids": ["f1074d7b70b5363dae506e1a62eb01904b433c11_00005"], "raw_no": 20, "edited": false, "screened_by": "claude"}
+{"question": "What is the maximum number of parameters that can be defined for a VolumeAttributesClass?", "gold_ids": ["8f1642962735115edaf7fa434b2a6d34aa0a4b7b_00006"], "raw_no": 21, "edited": false, "screened_by": "claude"}
+{"question": "How does PodGC clean up orphan pods?", "gold_ids": ["01df211130412600d098157d592cd5c940d3fc11_00015"], "raw_no": 25, "edited": false, "screened_by": "claude"}
+{"question": "What is the difference between KMS v1 and KMS v2?", "gold_ids": ["655029877cd61e118ff009600690669455a562ce_00000"], "raw_no": 28, "edited": false, "screened_by": "claude"}
+{"question": "How do I set the PersistentVolumeReclaimPolicy?", "gold_ids": ["824f10b393cc9915ff60f723766cbad2c0cddc65_00005"], "raw_no": 29, "edited": false, "screened_by": "claude"}
+{"question": "What is the name of the tool used to clone a MySQL Pod?", "gold_ids": ["609b20d9027a3524140235d288255ecc1fa49623_00010"], "raw_no": 30, "edited": false, "screened_by": "claude"}
+{"question": "What is a persistent volume claim?", "gold_ids": ["b32e6e4d8d401e52d8d66b2907ea82879252bfa5_00002"], "raw_no": 36, "edited": false, "screened_by": "claude"}
+{"question": "What does kubectl create --edit do?", "gold_ids": ["508f563ed2185f5f83c66e79b2906e1176b9c8fb_00009"], "raw_no": 38, "edited": false, "screened_by": "claude"}
+{"question": "What is the emulation option for Kubernetes control plane components?", "gold_ids": ["f9073f7354186b0968b7e83b9894603e93a5153b_00000"], "raw_no": 41, "edited": false, "screened_by": "claude"}
+{"question": "What is the name of the message sent from the postStart handler?", "gold_ids": ["6b8b45f8a0c6836c82874228045ccb64015ba3b3_00002"], "raw_no": 43, "edited": false, "screened_by": "claude"}
+{"question": "What is the default endpoint of the OpenTelemetry Collector?", "gold_ids": ["737ef74d3997b58d3417ad34a87353a50a917bd7_00006"], "raw_no": 44, "edited": false, "screened_by": "claude"}
+{"question": "What does kubeadm upgrade node do on worker nodes?", "gold_ids": ["d8e4286d575c6dca92bcc7a7fed60c13c8778090_00021"], "raw_no": 45, "edited": false, "screened_by": "claude"}
+{"question": "How are packets encapsulated in the Transparent (ovn-kubernetes) network mode on Windows?", "gold_ids": ["a270bca6f863fd9132667fb3fc32e7fec0d4d5e0_00007"], "raw_no": 47, "edited": true, "screened_by": "claude"}
+{"question": "How can I verify the kubectl binary on Windows using its checksum file?", "gold_ids": ["72666a3c3c966cc684805b6f2b6bde75d013d05d_00002"], "raw_no": 49, "edited": true, "screened_by": "claude"}
+{"question": "What is a Pod's effective request/limit?", "gold_ids": ["bebe7514e0c66deaa15bdc92e4cac8cc7b4991ff_00007"], "raw_no": 50, "edited": true, "screened_by": "claude"}
+{"question": "What does the PodResizePending condition mean, and what reasons can it have?", "gold_ids": ["85723648c0726dd7cbe572088f290561e5fc34af_00015"], "raw_no": 52, "edited": true, "screened_by": "claude", "note": "fixed after spot-check"}
+{"question": "How do I create a Secret from a configuration file with kubectl apply?", "gold_ids": ["c2501246965b2ff601b24edd2a5e865dc79ba74f_00001"], "raw_no": 55, "edited": true, "screened_by": "claude"}
+{"question": "What is the difference between keyPath and certificateChainPath?", "gold_ids": ["8c77462e5d9f5188b11c1591de32e52eb82956bf_00009"], "raw_no": 56, "edited": false, "screened_by": "claude"}
+{"question": "What are the default hard eviction thresholds for nodefs.available and imagefs.available?", "gold_ids": ["649ad7aab7ad5a4a5cd0cb8cd6f06d3cde3e08b2_00020"], "raw_no": 57, "edited": true, "screened_by": "claude"}
+{"question": "How do Deployments and Jobs differ in their restartPolicy?", "gold_ids": ["e6dd5ca29dea6597ed5295a7bb34f05e2ca72b62_00024"], "raw_no": 58, "edited": true, "screened_by": "claude"}
+{"question": "What is the process of binding a pod to a node?", "gold_ids": ["e6dd5ca29dea6597ed5295a7bb34f05e2ca72b62_00003"], "raw_no": 59, "edited": false, "screened_by": "claude"}
+{"question": "How do I generate a CSR with 2048bit?", "gold_ids": ["75757b6bd590b3633cf763df23c48314b960bbc0_00004"], "raw_no": 62, "edited": false, "screened_by": "claude"}
+{"question": "How can a kubectl plugin add a custom `kubectl create something` command?", "gold_ids": ["f3d195170ca6d8ddc9f3b693f3f1b8f2effeb7fd_00003"], "raw_no": 63, "edited": true, "screened_by": "claude"}
+{"question": "How can I prevent lingering Job pods from degrading cluster performance?", "gold_ids": ["99db8222b4987cb8d23816b43b7e4cbad22b1cad_00065"], "raw_no": 64, "edited": true, "screened_by": "claude"}
+{"question": "What is the mount path of workdir1 in the subPathExpr example?", "gold_ids": ["e4c7cdfb8dab4c00067fb961dc88f6f125235b58_00016"], "raw_no": 67, "edited": true, "screened_by": "claude"}
+{"question": "What is the best place to ask a question about Kubernetes?", "gold_ids": ["2fc82affe8db503782fffef31511ef1ee25f8a0d_00004"], "raw_no": 68, "edited": false, "screened_by": "claude"}
+{"question": "How do I generate CSR files for the control plane nodes with kubeadm?", "gold_ids": ["da6aa83d6b53adc4ac779619d79c0f5ceff4ac34_00041"], "raw_no": 69, "edited": true, "screened_by": "claude", "note": "fixed after spot-check"}
+{"question": "How can I check the status of a Composite Pod Group?", "gold_ids": ["371b7964c97ebe09270f3bfd81150c710cccc570_00022"], "raw_no": 71, "edited": false, "screened_by": "claude"}
+{"question": "How do I report a bug or feature request to SIG Windows?", "gold_ids": ["e1f2b13b60084f3782aeb25cb7437c3e3f6a8860_00030"], "raw_no": 72, "edited": false, "screened_by": "claude"}
+{"question": "What does the control plane do once the cloud provider allocates an IP address for a load balancer Service?", "gold_ids": ["f108189f6dc723cac537173a8fca51876122ca63_00010"], "raw_no": 73, "edited": true, "screened_by": "claude"}
+{"question": "What are the reasons for a pod to restart?", "gold_ids": ["5214946fcdea44c16e0c72b5f21fc0c0d05da7a0_00019"], "raw_no": 74, "edited": false, "screened_by": "claude"}
+{"question": "What is the analogy between pods and resource claims?", "gold_ids": ["16f63205d8ba5755a55dd7045f39053bd5df6bb4_00014"], "raw_no": 78, "edited": false, "screened_by": "claude"}
+{"question": "What are the risks of using seccomp?", "gold_ids": ["bc4308730fa56efe772bd9bad9461492a43af59b_00007"], "raw_no": 79, "edited": false, "screened_by": "claude"}
+{"question": "How are Pods with resource requests scheduled?", "gold_ids": ["bebe7514e0c66deaa15bdc92e4cac8cc7b4991ff_00018"], "raw_no": 80, "edited": false, "screened_by": "claude"}
+{"question": "What is the name of the Kubernetes-maintained pause image mentioned in the Windows docs?", "gold_ids": ["e1f2b13b60084f3782aeb25cb7437c3e3f6a8860_00022"], "raw_no": 81, "edited": true, "screened_by": "claude"}
+{"question": "What happens when a controller empties an object's finalizers field?", "gold_ids": ["31fa00610c13af1176c44d2c617d9b483e210ee6_00002"], "raw_no": 84, "edited": true, "screened_by": "claude"}
+{"question": "What is the best way to avoid dependency loops?", "gold_ids": ["e2334179416860b85c7a72e4f56ae29030392558_00026"], "raw_no": 85, "edited": false, "screened_by": "claude"}
+{"question": "How do I write new static Pod manifest files for control plane components with kubeadm?", "gold_ids": ["a54c5cd5046c04550ded76eed696100bb17924ab_00005"], "raw_no": 86, "edited": true, "screened_by": "claude"}
+{"question": "How do I change the settings of a database managed by an operator?", "gold_ids": ["0df80b5d77cbe76b36f4da69b1f804c9d60d0381_00006"], "raw_no": 87, "edited": true, "screened_by": "claude"}
+{"question": "How can I suspend a job?", "gold_ids": ["99db8222b4987cb8d23816b43b7e4cbad22b1cad_00074"], "raw_no": 89, "edited": false, "screened_by": "claude"}
+{"question": "How can I install kubectl on Windows using Chocolatey, Scoop or winget?", "gold_ids": ["72666a3c3c966cc684805b6f2b6bde75d013d05d_00004"], "raw_no": 90, "edited": true, "screened_by": "claude"}
+{"question": "How can I change a StatefulSet's replica count with kubectl edit or kubectl patch?", "gold_ids": ["de1f2a510064a7347a9b53bb177e9dc87ed25eed_00002"], "raw_no": 92, "edited": true, "screened_by": "claude"}
+{"question": "Which installation method does Kubernetes Dashboard support?", "gold_ids": ["de1860f31cd1c4b82eeb38b28c1af6199dcec8ae_00001"], "raw_no": 93, "edited": true, "screened_by": "claude"}
+{"question": "How do I create a Kubernetes namespace for an API extension?", "gold_ids": ["873bd16fb6f452ee40dec219efc0468928d21bd5_00002"], "raw_no": 96, "edited": false, "screened_by": "claude"}
+{"question": "How do I create the emptydir-mode-demo pod and check the permissions on its mounted volume?", "gold_ids": ["185cd2bc8ada0455240cc3a4e891c2de0993832c_00001"], "raw_no": 97, "edited": true, "screened_by": "claude"}
+{"question": "What happens when a ResourceClaim tolerates a device taint?", "gold_ids": ["6f3e958e890e6405e22a3560d15af4d6b2913888_00002"], "raw_no": 98, "edited": true, "screened_by": "claude"}
+{"question": "What is the checksum file used to validate the kubectl-convert binary on macOS?", "gold_ids": ["b8999883e671d614d52e1a2c55e06cd09ce7463e_00006"], "raw_no": 99, "edited": true, "screened_by": "claude"}
+{"question": "How do I configure PostgreSQL streaming replication?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I train a PyTorch model on multiple GPUs with DistributedDataParallel?", "gold_ids": [], "screened_by": "claude"}
+{"question": "What is the difference between git rebase and git merge?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I set up a Terraform remote backend on AWS S3?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I write a React useEffect hook that fetches data?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I configure Apache Kafka log retention?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I enable two-factor authentication on GitHub?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I create an AWS Lambda function in Python?", "gold_ids": [], "screened_by": "claude"}
+{"question": "What is the syntax of a SQL window function with PARTITION BY?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I renew a Let's Encrypt certificate with certbot?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I configure Grafana dashboard variables?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I set up Jenkins pipeline credentials?", "gold_ids": [], "screened_by": "claude"}
+{"question": "What is the best way to learn Rust ownership rules?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I configure SSH key authentication on Ubuntu?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I back up a MongoDB database with mongodump?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I set up a VPN with WireGuard?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I use pandas groupby to compute a rolling mean?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I configure Elasticsearch index lifecycle policies?", "gold_ids": [], "screened_by": "claude"}
+{"question": "What are the steps of the HTTP/3 QUIC handshake?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I deploy a Django app to Heroku?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I configure OAuth login with Google in Spring Boot?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I reduce memory usage in a Node.js application?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I resize an EBS volume on AWS?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I configure Azure Active Directory conditional access policies?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I write Ansible playbooks to provision servers?", "gold_ids": [], "screened_by": "claude"}
+{"question": "What is the CAP theorem?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I tune the JVM garbage collector for low latency?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I configure RabbitMQ dead letter exchanges?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I run a Spark job on a YARN cluster?", "gold_ids": [], "screened_by": "claude"}
+{"question": "How do I configure a BGP neighbor on a Cisco router?", "gold_ids": [], "screened_by": "claude"}
